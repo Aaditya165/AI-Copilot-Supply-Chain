@@ -1,0 +1,14 @@
+Flask
+pandas
+numpy
+plotly
+streamlit
+requests
+python-dotenv
+langchain
+langchain-groq
+langchain-experimental
+tabulate
+
+
+

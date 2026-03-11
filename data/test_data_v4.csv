@@ -1,0 +1,251 @@
+Order_ID,Order_Date,Ship_Date,Delivery_Date,Warehouse_ID,Product_Category,Shipping_Mode,Order_Quantity,Customer_Region
+ORD-1000,2024-02-08,2024-02-09,2024-02-14,WH-North,Apparel,Standard,43,North America
+ORD-1001,2024-02-21,2024-02-23,2024-02-24,WH-South,Industrial Tools,Express,6,North America
+ORD-1002,2024-01-29,2024-01-30,2024-02-09,WH-North,Electronics,Standard,39,LATAM
+ORD-1003,2024-01-15,2024-01-17,2024-01-27,WH-East,Home Decor,Express,46,Asia
+ORD-1004,2024-02-12,2024-02-14,2024-02-15,WH-Central,Office Supplies,Standard,24,Asia
+ORD-1005,2024-01-08,2024-01-11,2024-01-13,WH-South,Industrial Tools,Standard,11,Europe
+ORD-1006,2024-01-21,2024-01-23,2024-01-29,WH-North,Industrial Tools,Overnight,13,Europe
+ORD-1007,2024-02-08,2024-02-11,2024-02-20,WH-East,Electronics,Standard,34,LATAM
+ORD-1008,2024-02-27,2024-02-28,2024-03-07,WH-East,Office Supplies,Express,25,Asia
+ORD-1009,2024-01-19,2024-01-20,2024-01-25,WH-North,Apparel,Express,7,Asia
+ORD-1010,2024-01-23,2024-01-24,2024-01-25,WH-Central,Industrial Tools,Overnight,4,North America
+ORD-1011,2024-01-11,2024-01-12,2024-01-19,WH-North,Electronics,Express,8,LATAM
+ORD-1012,2024-01-11,2024-01-14,2024-01-19,WH-South,Apparel,Express,20,LATAM
+ORD-1013,2024-01-24,2024-01-25,2024-01-31,WH-North,Office Supplies,Express,29,North America
+ORD-1014,2024-02-22,2024-02-24,2024-03-02,WH-East,Industrial Tools,Standard,45,LATAM
+ORD-1015,2024-02-05,2024-02-07,2024-02-10,WH-North,Apparel,Standard,46,LATAM
+ORD-1016,2024-02-09,2024-02-11,2024-02-21,WH-Central,Apparel,Express,10,Europe
+ORD-1017,2024-01-24,2024-01-27,2024-01-30,WH-West,Apparel,Overnight,43,Asia
+ORD-1018,2024-01-03,2024-01-04,2024-01-09,WH-North,Industrial Tools,Standard,34,LATAM
+ORD-1019,2024-01-22,2024-01-23,2024-01-29,WH-Central,Industrial Tools,Overnight,26,Europe
+ORD-1020,2024-02-22,2024-02-23,2024-03-03,WH-Central,Home Decor,Express,41,Asia
+ORD-1021,2024-01-02,2024-01-05,2024-01-10,WH-East,Office Supplies,Express,49,North America
+ORD-1022,2024-01-24,2024-01-26,2024-01-27,WH-Central,Electronics,Standard,3,Europe
+ORD-1023,2024-02-13,2024-02-15,2024-02-19,WH-Central,Apparel,Express,6,Europe
+ORD-1024,2024-01-30,2024-01-31,2024-02-05,WH-Central,Home Decor,Standard,5,Asia
+ORD-1025,2024-02-07,2024-02-09,2024-02-19,WH-Central,Electronics,Express,5,North America
+ORD-1026,2024-01-02,2024-01-04,2024-01-14,WH-South,Home Decor,Express,47,Europe
+ORD-1027,2024-02-29,2024-03-03,2024-03-08,WH-South,Industrial Tools,Standard,23,LATAM
+ORD-1028,2024-01-21,2024-01-24,2024-01-31,WH-East,Apparel,Standard,49,LATAM
+ORD-1029,2024-02-02,2024-02-05,2024-02-09,WH-North,Electronics,Standard,9,LATAM
+ORD-1030,2024-01-12,2024-01-15,2024-01-16,WH-Central,Electronics,Express,35,North America
+ORD-1031,2024-02-27,2024-02-28,2024-03-04,WH-North,Electronics,Express,20,Europe
+ORD-1032,2024-01-22,2024-01-25,2024-02-01,WH-North,Electronics,Overnight,49,LATAM
+ORD-1033,2024-02-13,2024-02-15,2024-02-25,WH-East,Electronics,Standard,42,North America
+ORD-1034,2024-01-25,2024-01-26,2024-02-05,WH-Central,Home Decor,Express,35,LATAM
+ORD-1035,2024-02-18,2024-02-20,2024-02-26,WH-Central,Apparel,Express,18,Asia
+ORD-1036,2024-01-27,2024-01-29,2024-02-03,WH-West,Industrial Tools,Standard,17,Europe
+ORD-1037,2024-02-28,2024-03-01,2024-03-05,WH-North,Industrial Tools,Overnight,24,Europe
+ORD-1038,2024-02-11,2024-02-14,2024-02-16,WH-North,Industrial Tools,Standard,3,North America
+ORD-1039,2024-01-28,2024-01-31,2024-02-04,WH-South,Industrial Tools,Overnight,32,North America
+ORD-1040,2024-02-29,2024-03-01,2024-03-11,WH-West,Home Decor,Express,35,Europe
+ORD-1041,2024-01-16,2024-01-17,2024-01-27,WH-South,Office Supplies,Overnight,38,LATAM
+ORD-1042,2024-01-15,2024-01-18,2024-01-21,WH-South,Apparel,Express,13,LATAM
+ORD-1043,2024-02-16,2024-02-18,2024-02-28,WH-South,Electronics,Standard,47,Asia
+ORD-1044,2024-02-20,2024-02-21,2024-02-22,WH-East,Office Supplies,Standard,25,LATAM
+ORD-1045,2024-02-13,2024-02-16,2024-02-24,WH-East,Industrial Tools,Standard,9,North America
+ORD-1046,2024-02-24,2024-02-27,2024-03-03,WH-South,Office Supplies,Overnight,4,North America
+ORD-1047,2024-02-21,2024-02-24,2024-02-28,WH-West,Apparel,Express,14,LATAM
+ORD-1048,2024-02-26,2024-02-28,2024-03-07,WH-North,Electronics,Standard,37,North America
+ORD-1049,2024-01-03,2024-01-06,2024-01-13,WH-West,Electronics,Standard,34,Europe
+ORD-1050,2024-02-06,2024-02-09,2024-02-11,WH-Central,Apparel,Express,11,Europe
+ORD-1051,2024-02-20,2024-02-23,2024-02-24,WH-East,Apparel,Standard,41,LATAM
+ORD-1052,2024-01-07,2024-01-10,2024-01-14,WH-North,Industrial Tools,Express,3,Europe
+ORD-1053,2024-01-21,2024-01-22,2024-01-30,WH-North,Electronics,Express,28,Europe
+ORD-1054,2024-01-09,2024-01-10,2024-01-12,WH-Central,Office Supplies,Express,29,Asia
+ORD-1055,2024-02-08,2024-02-11,2024-02-14,WH-Central,Home Decor,Express,9,Asia
+ORD-1056,2024-01-18,2024-01-20,2024-01-21,WH-South,Home Decor,Express,3,Europe
+ORD-1057,2024-01-04,2024-01-05,2024-01-06,WH-East,Apparel,Overnight,25,LATAM
+ORD-1058,2024-01-25,2024-01-28,2024-01-31,WH-East,Industrial Tools,Standard,34,Asia
+ORD-1059,2024-02-29,2024-03-01,2024-03-06,WH-West,Home Decor,Overnight,12,North America
+ORD-1060,2024-01-14,2024-01-15,2024-01-18,WH-South,Electronics,Standard,42,North America
+ORD-1061,2024-02-19,2024-02-21,2024-02-22,WH-South,Apparel,Overnight,9,North America
+ORD-1062,2024-02-27,2024-03-01,2024-03-02,WH-South,Office Supplies,Express,15,LATAM
+ORD-1063,2024-01-09,2024-01-12,2024-01-20,WH-South,Apparel,Standard,40,Europe
+ORD-1064,2024-01-26,2024-01-28,2024-02-07,WH-East,Office Supplies,Standard,25,North America
+ORD-1065,2024-02-22,2024-02-24,2024-02-26,WH-East,Apparel,Overnight,5,LATAM
+ORD-1066,2024-01-02,2024-01-05,2024-01-08,WH-South,Apparel,Overnight,11,Asia
+ORD-1067,2024-01-20,2024-01-23,2024-01-25,WH-West,Apparel,Standard,34,Europe
+ORD-1068,2024-01-28,2024-01-30,2024-02-02,WH-North,Office Supplies,Overnight,24,Asia
+ORD-1069,2024-02-16,2024-02-17,2024-02-24,WH-North,Office Supplies,Overnight,15,LATAM
+ORD-1070,2024-02-29,2024-03-01,2024-03-02,WH-West,Apparel,Overnight,38,North America
+ORD-1071,2024-01-07,2024-01-09,2024-01-19,WH-South,Home Decor,Express,8,North America
+ORD-1072,2024-02-13,2024-02-14,2024-02-22,WH-East,Industrial Tools,Express,5,LATAM
+ORD-1073,2024-01-08,2024-01-10,2024-01-20,WH-North,Industrial Tools,Overnight,48,North America
+ORD-1074,2024-02-16,2024-02-17,2024-02-27,WH-Central,Industrial Tools,Overnight,26,Europe
+ORD-1075,2024-02-04,2024-02-05,2024-02-15,WH-Central,Office Supplies,Express,18,LATAM
+ORD-1076,2024-01-14,2024-01-17,2024-01-19,WH-West,Office Supplies,Express,6,Asia
+ORD-1077,2024-01-17,2024-01-20,2024-01-23,WH-South,Home Decor,Standard,37,LATAM
+ORD-1078,2024-02-05,2024-02-06,2024-02-15,WH-North,Industrial Tools,Standard,48,Europe
+ORD-1079,2024-02-19,2024-02-20,2024-02-27,WH-South,Industrial Tools,Express,13,Europe
+ORD-1080,2024-02-09,2024-02-12,2024-02-16,WH-North,Apparel,Overnight,28,LATAM
+ORD-1081,2024-01-04,2024-01-07,2024-01-17,WH-West,Office Supplies,Overnight,5,LATAM
+ORD-1082,2024-01-02,2024-01-05,2024-01-10,WH-West,Industrial Tools,Overnight,13,North America
+ORD-1083,2024-01-06,2024-01-08,2024-01-10,WH-Central,Home Decor,Overnight,17,Europe
+ORD-1084,2024-02-23,2024-02-24,2024-03-03,WH-South,Home Decor,Standard,40,LATAM
+ORD-1085,2024-02-11,2024-02-14,2024-02-18,WH-Central,Industrial Tools,Express,45,LATAM
+ORD-1086,2024-01-04,2024-01-05,2024-01-14,WH-South,Office Supplies,Overnight,32,Europe
+ORD-1087,2024-02-23,2024-02-25,2024-03-01,WH-Central,Home Decor,Standard,29,LATAM
+ORD-1088,2024-01-29,2024-01-31,2024-02-09,WH-East,Apparel,Overnight,3,North America
+ORD-1089,2024-01-18,2024-01-21,2024-01-25,WH-East,Home Decor,Express,40,Europe
+ORD-1090,2024-01-26,2024-01-28,2024-02-07,WH-East,Electronics,Standard,34,North America
+ORD-1091,2024-02-13,2024-02-14,2024-02-19,WH-East,Electronics,Express,40,North America
+ORD-1092,2024-02-03,2024-02-06,2024-02-15,WH-North,Office Supplies,Express,27,North America
+ORD-1093,2024-01-10,2024-01-11,2024-01-19,WH-East,Industrial Tools,Standard,13,North America
+ORD-1094,2024-02-05,2024-02-06,2024-02-09,WH-West,Office Supplies,Standard,45,Europe
+ORD-1095,2024-01-14,2024-01-16,2024-01-17,WH-West,Office Supplies,Standard,33,North America
+ORD-1096,2024-01-31,2024-02-02,2024-02-05,WH-North,Office Supplies,Standard,6,North America
+ORD-1097,2024-02-17,2024-02-19,2024-02-23,WH-East,Office Supplies,Standard,24,LATAM
+ORD-1098,2024-01-15,2024-01-17,2024-01-19,WH-East,Apparel,Standard,19,Europe
+ORD-1099,2024-01-08,2024-01-10,2024-01-11,WH-East,Apparel,Standard,16,Europe
+ORD-1100,2024-01-14,2024-01-17,2024-01-24,WH-Central,Home Decor,Overnight,40,Asia
+ORD-1101,2024-01-23,2024-01-24,2024-02-01,WH-South,Electronics,Express,28,Europe
+ORD-1102,2024-02-29,2024-03-01,2024-03-08,WH-Central,Office Supplies,Standard,33,Europe
+ORD-1103,2024-02-26,2024-02-27,2024-03-03,WH-South,Home Decor,Overnight,48,Asia
+ORD-1104,2024-02-09,2024-02-10,2024-02-11,WH-East,Electronics,Overnight,41,Europe
+ORD-1105,2024-01-21,2024-01-23,2024-01-30,WH-East,Industrial Tools,Overnight,13,Europe
+ORD-1106,2024-01-16,2024-01-17,2024-01-24,WH-Central,Apparel,Express,43,Europe
+ORD-1107,2024-02-14,2024-02-17,2024-02-26,WH-Central,Electronics,Standard,45,Europe
+ORD-1108,2024-01-18,2024-01-21,2024-01-24,WH-South,Industrial Tools,Overnight,25,Asia
+ORD-1109,2024-02-16,2024-02-17,2024-02-26,WH-West,Electronics,Express,42,Europe
+ORD-1110,2024-02-22,2024-02-23,2024-02-24,WH-South,Apparel,Express,36,Europe
+ORD-1111,2024-01-24,2024-01-27,2024-01-28,WH-Central,Apparel,Express,27,Asia
+ORD-1112,2024-01-26,2024-01-29,2024-02-02,WH-Central,Home Decor,Overnight,38,LATAM
+ORD-1113,2024-01-25,2024-01-27,2024-02-05,WH-North,Office Supplies,Standard,7,North America
+ORD-1114,2024-02-29,2024-03-03,2024-03-09,WH-Central,Electronics,Overnight,5,LATAM
+ORD-1115,2024-02-29,2024-03-02,2024-03-05,WH-North,Electronics,Overnight,43,Asia
+ORD-1116,2024-02-29,2024-03-02,2024-03-03,WH-West,Industrial Tools,Standard,45,North America
+ORD-1117,2024-02-14,2024-02-16,2024-02-20,WH-South,Apparel,Standard,31,Asia
+ORD-1118,2024-02-10,2024-02-12,2024-02-21,WH-South,Electronics,Standard,23,Asia
+ORD-1119,2024-01-29,2024-01-31,2024-02-03,WH-North,Apparel,Express,42,Europe
+ORD-1120,2024-01-15,2024-01-16,2024-01-25,WH-South,Electronics,Standard,10,North America
+ORD-1121,2024-02-14,2024-02-17,2024-02-24,WH-Central,Home Decor,Overnight,32,Europe
+ORD-1122,2024-01-01,2024-01-03,2024-01-07,WH-East,Office Supplies,Standard,43,North America
+ORD-1123,2024-01-25,2024-01-28,2024-01-31,WH-North,Electronics,Overnight,30,Asia
+ORD-1124,2024-01-07,2024-01-10,2024-01-20,WH-South,Apparel,Express,39,Asia
+ORD-1125,2024-01-09,2024-01-11,2024-01-16,WH-North,Home Decor,Overnight,31,LATAM
+ORD-1126,2024-01-24,2024-01-25,2024-01-30,WH-North,Electronics,Overnight,18,North America
+ORD-1127,2024-01-01,2024-01-03,2024-01-06,WH-East,Industrial Tools,Standard,36,Europe
+ORD-1128,2024-02-13,2024-02-14,2024-02-23,WH-Central,Office Supplies,Standard,2,LATAM
+ORD-1129,2024-01-08,2024-01-11,2024-01-15,WH-North,Electronics,Overnight,14,LATAM
+ORD-1130,2024-01-24,2024-01-25,2024-01-30,WH-South,Home Decor,Standard,13,LATAM
+ORD-1131,2024-01-11,2024-01-12,2024-01-16,WH-West,Industrial Tools,Express,29,Europe
+ORD-1132,2024-02-20,2024-02-21,2024-02-26,WH-North,Home Decor,Express,12,LATAM
+ORD-1133,2024-01-17,2024-01-20,2024-01-27,WH-North,Home Decor,Standard,39,Europe
+ORD-1134,2024-01-08,2024-01-11,2024-01-20,WH-East,Industrial Tools,Express,2,LATAM
+ORD-1135,2024-02-04,2024-02-05,2024-02-12,WH-Central,Home Decor,Standard,32,Europe
+ORD-1136,2024-02-04,2024-02-05,2024-02-10,WH-West,Industrial Tools,Overnight,13,Asia
+ORD-1137,2024-02-02,2024-02-04,2024-02-14,WH-South,Electronics,Overnight,46,Asia
+ORD-1138,2024-02-28,2024-02-29,2024-03-10,WH-West,Industrial Tools,Express,27,Asia
+ORD-1139,2024-01-05,2024-01-07,2024-01-14,WH-South,Industrial Tools,Standard,49,Asia
+ORD-1140,2024-02-11,2024-02-12,2024-02-22,WH-Central,Office Supplies,Standard,41,Asia
+ORD-1141,2024-02-08,2024-02-10,2024-02-15,WH-South,Industrial Tools,Express,17,LATAM
+ORD-1142,2024-02-27,2024-03-01,2024-03-04,WH-East,Industrial Tools,Overnight,40,LATAM
+ORD-1143,2024-02-10,2024-02-11,2024-02-18,WH-East,Electronics,Express,31,LATAM
+ORD-1144,2024-01-28,2024-01-29,2024-01-31,WH-East,Office Supplies,Overnight,34,Europe
+ORD-1145,2024-01-07,2024-01-08,2024-01-17,WH-East,Apparel,Standard,24,Europe
+ORD-1146,2024-01-09,2024-01-10,2024-01-20,WH-West,Electronics,Overnight,45,Europe
+ORD-1147,2024-01-08,2024-01-10,2024-01-20,WH-Central,Electronics,Express,35,Europe
+ORD-1148,2024-01-12,2024-01-13,2024-01-14,WH-South,Apparel,Standard,48,Asia
+ORD-1149,2024-02-03,2024-02-06,2024-02-12,WH-South,Industrial Tools,Express,6,Asia
+ORD-1150,2024-02-02,2024-02-05,2024-02-12,WH-East,Home Decor,Express,19,Asia
+ORD-1151,2024-02-17,2024-02-18,2024-02-26,WH-East,Office Supplies,Overnight,30,North America
+ORD-1152,2024-02-24,2024-02-27,2024-03-08,WH-North,Home Decor,Express,7,LATAM
+ORD-1153,2024-01-23,2024-01-24,2024-02-02,WH-Central,Apparel,Overnight,10,Europe
+ORD-1154,2024-01-24,2024-01-25,2024-01-27,WH-West,Electronics,Standard,41,Europe
+ORD-1155,2024-02-06,2024-02-09,2024-02-19,WH-South,Electronics,Overnight,32,Asia
+ORD-1156,2024-02-04,2024-02-05,2024-02-07,WH-North,Office Supplies,Standard,34,Europe
+ORD-1157,2024-02-13,2024-02-16,2024-02-21,WH-North,Electronics,Overnight,28,Europe
+ORD-1158,2024-02-09,2024-02-11,2024-02-16,WH-South,Electronics,Express,15,LATAM
+ORD-1159,2024-01-22,2024-01-23,2024-01-29,WH-West,Office Supplies,Overnight,30,Asia
+ORD-1160,2024-01-27,2024-01-29,2024-02-01,WH-North,Office Supplies,Overnight,37,LATAM
+ORD-1161,2024-02-04,2024-02-07,2024-02-15,WH-North,Apparel,Standard,29,North America
+ORD-1162,2024-01-01,2024-01-03,2024-01-04,WH-Central,Electronics,Express,22,North America
+ORD-1163,2024-02-04,2024-02-06,2024-02-12,WH-West,Electronics,Overnight,4,North America
+ORD-1164,2024-02-06,2024-02-09,2024-02-13,WH-North,Apparel,Express,20,Asia
+ORD-1165,2024-02-16,2024-02-18,2024-02-19,WH-West,Industrial Tools,Overnight,32,Europe
+ORD-1166,2024-01-14,2024-01-16,2024-01-23,WH-South,Industrial Tools,Overnight,36,Asia
+ORD-1167,2024-01-03,2024-01-06,2024-01-15,WH-East,Industrial Tools,Express,4,Asia
+ORD-1168,2024-01-01,2024-01-03,2024-01-07,WH-North,Apparel,Overnight,27,Europe
+ORD-1169,2024-01-05,2024-01-08,2024-01-12,WH-Central,Electronics,Express,17,LATAM
+ORD-1170,2024-01-26,2024-01-28,2024-02-03,WH-South,Apparel,Overnight,12,North America
+ORD-1171,2024-02-24,2024-02-27,2024-03-01,WH-West,Apparel,Standard,22,LATAM
+ORD-1172,2024-01-14,2024-01-17,2024-01-23,WH-South,Industrial Tools,Express,17,North America
+ORD-1173,2024-02-08,2024-02-10,2024-02-17,WH-North,Home Decor,Overnight,10,Asia
+ORD-1174,2024-01-27,2024-01-29,2024-02-08,WH-West,Electronics,Overnight,1,North America
+ORD-1175,2024-01-09,2024-01-11,2024-01-21,WH-East,Industrial Tools,Standard,22,Asia
+ORD-1176,2024-01-15,2024-01-16,2024-01-19,WH-South,Home Decor,Express,26,LATAM
+ORD-1177,2024-01-15,2024-01-16,2024-01-23,WH-North,Home Decor,Overnight,18,Asia
+ORD-1178,2024-01-26,2024-01-27,2024-01-30,WH-Central,Office Supplies,Standard,14,LATAM
+ORD-1179,2024-02-11,2024-02-14,2024-02-16,WH-West,Electronics,Overnight,47,Europe
+ORD-1180,2024-02-29,2024-03-02,2024-03-12,WH-South,Home Decor,Express,29,Europe
+ORD-1181,2024-01-13,2024-01-16,2024-01-20,WH-South,Industrial Tools,Overnight,12,Europe
+ORD-1182,2024-02-20,2024-02-21,2024-02-29,WH-East,Office Supplies,Overnight,36,Asia
+ORD-1183,2024-02-01,2024-02-03,2024-02-12,WH-East,Electronics,Overnight,35,Europe
+ORD-1184,2024-02-08,2024-02-11,2024-02-18,WH-Central,Apparel,Overnight,12,North America
+ORD-1185,2024-02-18,2024-02-20,2024-02-21,WH-Central,Industrial Tools,Standard,7,LATAM
+ORD-1186,2024-02-21,2024-02-24,2024-02-27,WH-North,Home Decor,Standard,29,LATAM
+ORD-1187,2024-02-01,2024-02-03,2024-02-12,WH-North,Home Decor,Express,11,North America
+ORD-1188,2024-01-04,2024-01-05,2024-01-06,WH-Central,Industrial Tools,Standard,33,Asia
+ORD-1189,2024-01-30,2024-01-31,2024-02-09,WH-Central,Home Decor,Standard,6,Asia
+ORD-1190,2024-02-06,2024-02-08,2024-02-16,WH-West,Office Supplies,Express,47,LATAM
+ORD-1191,2024-01-23,2024-01-26,2024-01-27,WH-East,Electronics,Standard,15,Europe
+ORD-1192,2024-02-08,2024-02-09,2024-02-15,WH-North,Office Supplies,Standard,32,Asia
+ORD-1193,2024-02-14,2024-02-15,2024-02-20,WH-East,Home Decor,Express,11,Asia
+ORD-1194,2024-01-15,2024-01-16,2024-01-22,WH-East,Apparel,Express,23,North America
+ORD-1195,2024-02-12,2024-02-14,2024-02-24,WH-Central,Electronics,Express,26,North America
+ORD-1196,2024-01-29,2024-01-31,2024-02-05,WH-West,Electronics,Overnight,34,Europe
+ORD-1197,2024-02-05,2024-02-08,2024-02-14,WH-South,Industrial Tools,Overnight,46,Asia
+ORD-1198,2024-01-13,2024-01-16,2024-01-21,WH-West,Industrial Tools,Express,34,Asia
+ORD-1199,2024-02-01,2024-02-04,2024-02-09,WH-West,Apparel,Express,29,North America
+ORD-1200,2024-01-07,2024-01-09,2024-01-13,WH-East,Electronics,Express,4,Asia
+ORD-1201,2024-02-28,2024-03-01,2024-03-04,WH-West,Apparel,Overnight,17,LATAM
+ORD-1202,2024-02-20,2024-02-23,2024-02-26,WH-North,Industrial Tools,Overnight,35,North America
+ORD-1203,2024-01-22,2024-01-25,2024-01-29,WH-East,Industrial Tools,Standard,13,Europe
+ORD-1204,2024-01-28,2024-01-30,2024-02-08,WH-North,Electronics,Standard,41,North America
+ORD-1205,2024-01-02,2024-01-05,2024-01-07,WH-South,Office Supplies,Express,39,Asia
+ORD-1206,2024-02-11,2024-02-12,2024-02-21,WH-East,Home Decor,Overnight,15,Europe
+ORD-1207,2024-02-14,2024-02-16,2024-02-17,WH-South,Industrial Tools,Overnight,29,North America
+ORD-1208,2024-02-26,2024-02-29,2024-03-01,WH-East,Industrial Tools,Overnight,29,LATAM
+ORD-1209,2024-02-22,2024-02-24,2024-02-29,WH-Central,Office Supplies,Express,11,LATAM
+ORD-1210,2024-01-06,2024-01-07,2024-01-13,WH-West,Office Supplies,Standard,32,North America
+ORD-1211,2024-01-28,2024-01-30,2024-02-05,WH-Central,Apparel,Express,2,LATAM
+ORD-1212,2024-01-28,2024-01-30,2024-02-02,WH-South,Apparel,Standard,47,LATAM
+ORD-1213,2024-02-13,2024-02-15,2024-02-22,WH-West,Home Decor,Standard,14,LATAM
+ORD-1214,2024-02-13,2024-02-15,2024-02-24,WH-East,Home Decor,Express,20,Europe
+ORD-1215,2024-01-20,2024-01-21,2024-01-31,WH-West,Electronics,Standard,22,LATAM
+ORD-1216,2024-01-30,2024-02-01,2024-02-09,WH-North,Apparel,Standard,11,LATAM
+ORD-1217,2024-01-11,2024-01-13,2024-01-19,WH-West,Industrial Tools,Overnight,27,LATAM
+ORD-1218,2024-02-27,2024-03-01,2024-03-09,WH-North,Apparel,Standard,3,Europe
+ORD-1219,2024-02-24,2024-02-26,2024-03-02,WH-West,Industrial Tools,Express,17,North America
+ORD-1220,2024-01-28,2024-01-31,2024-02-08,WH-North,Office Supplies,Express,44,Asia
+ORD-1221,2024-01-25,2024-01-26,2024-02-05,WH-South,Apparel,Standard,28,LATAM
+ORD-1222,2024-02-08,2024-02-09,2024-02-13,WH-Central,Office Supplies,Overnight,29,North America
+ORD-1223,2024-02-02,2024-02-03,2024-02-13,WH-East,Home Decor,Overnight,21,LATAM
+ORD-1224,2024-01-01,2024-01-02,2024-01-10,WH-West,Home Decor,Standard,47,Europe
+ORD-1225,2024-02-26,2024-02-29,2024-03-10,WH-Central,Electronics,Standard,16,North America
+ORD-1226,2024-01-27,2024-01-29,2024-01-31,WH-East,Apparel,Express,37,Europe
+ORD-1227,2024-02-26,2024-02-27,2024-03-03,WH-East,Office Supplies,Standard,20,LATAM
+ORD-1228,2024-02-21,2024-02-23,2024-03-03,WH-North,Industrial Tools,Overnight,6,LATAM
+ORD-1229,2024-01-13,2024-01-16,2024-01-20,WH-South,Home Decor,Standard,19,Europe
+ORD-1230,2024-02-10,2024-02-13,2024-02-19,WH-South,Home Decor,Express,5,Asia
+ORD-1231,2024-01-03,2024-01-06,2024-01-07,WH-Central,Industrial Tools,Express,3,Europe
+ORD-1232,2024-02-08,2024-02-09,2024-02-18,WH-South,Office Supplies,Express,1,LATAM
+ORD-1233,2024-01-06,2024-01-08,2024-01-09,WH-West,Office Supplies,Express,38,Europe
+ORD-1234,2024-01-08,2024-01-10,2024-01-15,WH-South,Apparel,Express,15,Asia
+ORD-1235,2024-01-27,2024-01-29,2024-02-02,WH-Central,Apparel,Standard,34,Europe
+ORD-1236,2024-01-09,2024-01-12,2024-01-15,WH-South,Electronics,Standard,35,Asia
+ORD-1237,2024-02-06,2024-02-07,2024-02-13,WH-West,Home Decor,Standard,49,Asia
+ORD-1238,2024-02-02,2024-02-05,2024-02-07,WH-North,Apparel,Standard,25,Europe
+ORD-1239,2024-02-20,2024-02-23,2024-02-26,WH-Central,Office Supplies,Express,24,Europe
+ORD-1240,2024-02-11,2024-02-13,2024-02-18,WH-North,Industrial Tools,Overnight,12,North America
+ORD-1241,2024-02-13,2024-02-16,2024-02-25,WH-North,Office Supplies,Standard,18,LATAM
+ORD-1242,2024-01-24,2024-01-26,2024-01-28,WH-North,Home Decor,Overnight,15,Asia
+ORD-1243,2024-01-15,2024-01-16,2024-01-26,WH-East,Office Supplies,Standard,44,North America
+ORD-1244,2024-02-28,2024-03-01,2024-03-09,WH-East,Electronics,Standard,16,Europe
+ORD-1245,2024-02-23,2024-02-24,2024-02-26,WH-North,Home Decor,Overnight,27,LATAM
+ORD-1246,2024-02-01,2024-02-03,2024-02-08,WH-Central,Industrial Tools,Express,8,North America
+ORD-1247,2024-02-01,2024-02-04,2024-02-11,WH-West,Electronics,Standard,46,Asia
+ORD-1248,2024-01-24,2024-01-27,2024-02-04,WH-West,Home Decor,Standard,25,North America
+ORD-1249,2024-02-10,2024-02-11,2024-02-12,WH-South,Industrial Tools,Standard,17,Asia
